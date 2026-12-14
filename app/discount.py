@@ -1,5 +1,6 @@
 import math
 
+
 def final_price(amount: int) -> int:
     if amount <= 0:
         raise ValueError("Сумма заказа должна быть больше нуля")
