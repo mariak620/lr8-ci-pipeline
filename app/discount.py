@@ -1,6 +1,4 @@
 import math
-import os
-
 
 def final_price(amount: int) -> int:
     if amount <= 0:
@@ -8,4 +6,3 @@ def final_price(amount: int) -> int:
     if amount >= 5000:
         return math.floor(amount * 0.95)
     return amount
-    
